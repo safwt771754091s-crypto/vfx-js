@@ -80,7 +80,7 @@
     "@vfx-js/core": "workspace:*",
     "happy-dom": "21.0.4",
     "lint-staged": "^17.6.0",
-    "next": "16.4.3",
+    "next": "16.4.5",
     "npm-run-all2": "^9.0.4",
     "react": "19.3.1",
     "react-dom": "19.3.1",
