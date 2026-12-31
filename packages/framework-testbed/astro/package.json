@@ -12,7 +12,7 @@
     "@astrojs/react": "7.1.2",
     "@vfx-js/astro": "workspace:*",
     "@vfx-js/testbed-shared": "workspace:*",
-    "astro": "^7.4.2",
+    "astro": "^7.4.7",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
